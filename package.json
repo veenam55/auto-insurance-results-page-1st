@@ -1,0 +1,9 @@
+{
+  "name": "auto-insurance-results-page",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python3 -m http.server 4177",
+    "start": "python3 -m http.server 4177"
+  }
+}

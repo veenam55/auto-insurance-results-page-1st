@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="plus_jakarta_sans_9ab9ae93-module__IFaDWq__variable schnyder_f60650df-module__9CwCyW__variable caveat_e45597f7-module__swr17G__variable">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find your car insurance fit</title>
+  <meta name="description" content="Answer a few questions about you, your car and how you drive, and we'll match you to the insurer that suits your situation.">
+  <link rel="stylesheet" href="css/a.css">
+  <link rel="stylesheet" href="css/b.css">
+  <link rel="stylesheet" href="css/ab.css?v=35">
+  <style>
+    .version-links {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .version-links-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: min(560px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+    .version-links h1 {
+      margin: 8px 0 12px;
+      font-family: var(--font-schnyder), schnyder, Georgia, serif;
+      font-size: 40px;
+      font-weight: 600;
+      letter-spacing: -0.06em;
+      line-height: 1.14;
+    }
+    .version-links p {
+      margin: 0 0 28px;
+      color: var(--ink-2);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .version-links-list {
+      display: grid;
+      gap: 12px;
+    }
+    .version-links-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--raised);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .version-links-list a:hover {
+      border-color: var(--accent);
+    }
+    .version-links-list span {
+      font-weight: 500;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="version-links">
+    <header class="journey-head">
+      <div class="journey-wordmark">
+        <img class="journey-wordmark-img" src="images/forbes-advisor.png" width="525" height="66" alt="Forbes Advisor">
+      </div>
+      <nav class="journey-head-links">
+        <a href="#">Advertiser Disclosure</a>
+      </nav>
+    </header>
+    <main class="version-links-main">
+      <p class="journey-report-eyebrow">Results versions</p>
+      <h1>Choose a version</h1>
+      <p>Open version A or version B on its own page.</p>
+      <nav class="version-links-list" aria-label="Results versions">
+        <a href="a.html">Version A <span>Continue</span></a>
+        <a href="b.html">Version B <span>Get my quote</span></a>
+      </nav>
+    </main>
+  </div>
+  <script>
+    const version = new URLSearchParams(window.location.search).get("v");
+    if (version === "a") window.location.replace("a.html");
+    if (version === "b") window.location.replace("b.html");
+  </script>
+</body>
+</html>
+

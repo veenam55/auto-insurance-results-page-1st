@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/", "has": [{ "type": "query", "key": "v", "value": "a" }], "destination": "/a", "permanent": false },
+    { "source": "/", "has": [{ "type": "query", "key": "v", "value": "b" }], "destination": "/b", "permanent": false },
+    { "source": "/", "has": [{ "type": "query", "key": "v", "value": "final" }], "destination": "/", "permanent": false }
+  ]
+}
